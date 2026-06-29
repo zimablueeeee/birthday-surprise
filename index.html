@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<section class="hero">
+
+
+<p class="intro">
+
+<strong>Dear Birthday Girl,</strong>
+
+<br><br>
+
+Before you continue...
+
+<br><br>
+
+Please confirm your real age.
+
+</p>
+
+<div class="choices">
+
+<button class="choice" onclick="checkAge(15)">
+15
+</button>
+
+<button class="choice" onclick="checkAge(31)">
+31
+</button>
+
+</div>
+
+<p id="response"></p>
+</section>
+
+<section id="letterSection">
+
+<div class="letter">
+
+
+<p id="typewriter"></p>
+
+<div class="buttons">
+
+
+
+<button id="wishBtn">
+🏮 Make A Birthday Wish
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<div id="lanternContainer"></div>
+
+<canvas id="confetti"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
